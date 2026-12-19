@@ -1,1 +1,6 @@
+yfinance
 requests
+pandas
+matplotlib
+mplfinance
+six

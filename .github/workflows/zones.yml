@@ -2,9 +2,7 @@ name: Forex zones
 
 on:
   schedule:
-    - cron: "*/15 21-23 * * 0"   # Sunday 21:00-23:59 UTC (market opens)
-    - cron: "*/15 * * * 1-4"     # Monday to Thursday, all day
-    - cron: "*/15 0-21 * * 5"    # Friday 00:00-21:59 UTC (market closes)
+     - cron: "*/15 * * * *"   # every 15 minutes, every day (UTC)
   workflow_dispatch:            # lets you run it by hand to test
 
 jobs:

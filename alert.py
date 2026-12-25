@@ -20,6 +20,11 @@ ALWAYS_SEND = os.environ.get("ALWAYS_SEND") == "true"   # true on manual test ru
 PAIRS = [
     ("EUR/USD", "EURUSD=X", 5, 0.0001),
     ("GBP/USD", "GBPUSD=X", 5, 0.0001),
+    ("USD/JPY", "USDJPY=X", 3, 0.01),
+    ("USD/CHF", "USDCHF=X", 5, 0.0001),
+    ("USD/CAD", "USDCAD=X", 5, 0.0001),
+    ("AUD/USD", "AUDUSD=X", 5, 0.0001),
+    ("NZD/USD", "NZDUSD=X", 5, 0.0001),
 ]
 
 IMPULSE_ATR = 1.3     # impulse body must be this many times ATR (15m)
